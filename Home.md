@@ -1,7 +1,10 @@
-# Welcome to the PES1UG25CA082 Wiki
+# Project Documentation Wiki
 
-This wiki provides detailed guides for the **Student Task Manager** project.
+Welcome to the official documentation wiki for this repository.
 
-## Wiki Pages
-- [[Home]]
-- [[Installation and Setup]]
+## Table of Contents
+- [[Home]] — Overview and index of documentation
+- [[Setup Guide]] — Step-by-step installation and environment setup
+
+## Purpose
+This Wiki organizes non-code documentation into separate, easy-to-navigate topics.
